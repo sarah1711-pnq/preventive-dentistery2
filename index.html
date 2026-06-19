@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Preventive Dentistry Guide - دليل طب الأسنان الوقائي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body dir="ltr">
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container navbar">
+      <!-- Inline SVG Logo with localizable text elements -->
+      <a href="#" class="nav-logo" aria-label="Preventive Dentistry Guide Logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250">
+          <defs>
+            <linearGradient id="navShieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0EA5E9" />
+              <stop offset="100%" stop-color="#0D9488" />
+            </linearGradient>
+            <linearGradient id="navToothGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="100%" stop-color="#F0FDFA" />
+            </linearGradient>
+            <filter id="navDropShadow" x="-10%" y="-10%" width="125%" height="125%">
+              <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F766E" flood-opacity="0.15" />
+            </filter>
+          </defs>
+          <g transform="translate(40, -10)">
+            <path d="M 130 50 
+                     C 180 50, 210 60, 210 110 
+                     C 210 165, 170 205, 130 230 
+                     C 90 205, 50 165, 50 110 
+                     C 50 60, 80 50, 130 50 Z" fill="url(#navShieldGrad)" filter="url(#navDropShadow)" />
+            <path d="M 105 100 
+                     C 112 100, 120 108, 130 108 
+                     C 140 108, 148 100, 155 100 
+                     C 165 100, 168 115, 165 130 
+                     C 162 145, 158 158, 152 158 
+                     C 147 158, 142 145, 130 138 
+                     C 118 145, 113 158, 108 158 
+                     C 102 158, 98 145, 95 130 
+                     C 92 115, 95 100, 105 100 Z" fill="url(#navToothGrad)" />
+            <path d="M 105 132 L 123 150 L 155 110" fill="none" stroke="#FFFFFF" stroke-width="12"
+              stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 105 132 L 123 150 L 155 110" fill="none" stroke="#0D9488" stroke-width="6" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </g>
+          <g transform="translate(280, 0)">
+            <text x="0" y="115" font-family="system-ui, -apple-system, sans-serif" font-size="38" font-weight="800"
+              fill="#0F766E" letter-spacing="-0.5px" data-translate="nav-title">Preventive Dentistry</text>
+            <text x="0" y="160" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="500"
+              fill="#0EA5E9" letter-spacing="4px" data-translate="nav-subtitle">GUIDE</text>
+          </g>
+        </svg>
+      </a>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <!-- Language Switcher -->
+        <button class="icon-btn" onclick="toggleLanguage()" aria-label="Switch Language">
+          🌐 <span data-translate="nav-lang-btn">العربية</span>
+        </button>
+        <!-- Theme Toggle -->
+        <button class="icon-btn" onclick="toggleTheme()" aria-label="Toggle Dark Mode">
+          <span id="theme-icon">🌙</span> <span data-translate="nav-theme-btn">Dark Mode</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section container">
+    <span class="hero-badge" data-translate="hero-badge">PREVENTIVE HEALTH EDUCATION</span>
+    <h1>
+      <span class="gradient-text" data-translate="hero-title-1">Your Shield for a</span><br>
+      <span data-translate="hero-title-2">Healthy Smile</span>
+    </h1>
+    <p data-translate="hero-desc">
+      Welcome to the ultimate guide for preventive dental care. Learn how to protect your teeth, prevent decay, and
+      maintain optimal oral hygiene for life through simple, clinical, and evidence-based habits.
+    </p>
+    <div class="hero-buttons">
+      <a href="#quiz" class="btn btn-primary" data-translate="hero-cta-primary">Assess Your Oral Health</a>
+      <a href="#library" class="btn btn-secondary" data-translate="hero-cta-secondary">Explore Guides</a>
+    </div>
+  </section>
+
+  <!-- Daily Habits Section -->
+  <section class="section container" id="habits">
+    <div class="section-title">
+      <h2 data-translate="tips-title">Daily Preventive Habits</h2>
+      <p data-translate="tips-subtitle">The cornerstone of clinical dental health starts at home. Simple daily actions
+        build strong defensive shields.</p>
+    </div>
+
+    <div class="cards-grid">
+      <!-- Tip 1 -->
+      <div class="card">
+        <!-- Brushing Custom SVG Icon -->
+        <svg class="card-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 52 L42 22" stroke="var(--secondary)" stroke-width="4.5" />
+          <rect x="42" y="10" width="12" height="12" rx="2" fill="var(--primary)" />
+          <path d="M42 22 C 45 19, 48 19, 52 22 L 52 10" stroke="var(--accent)" stroke-width="2.5" />
+          <path d="M38 26 L42 22M34 30 L38 26M30 34 L34 30" stroke="var(--text-muted)" />
+        </svg>
+        <h3 data-translate="tip1-title">Correct Brushing</h3>
+        <p data-translate="tip1-desc">Brush twice daily using soft bristles and fluoride toothpaste for at least 2
+          minutes. Focus on the gumline.</p>
+      </div>
+
+      <!-- Tip 2 -->
+      <div class="card">
+        <!-- Flossing Custom SVG Icon -->
+        <svg class="card-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="32" cy="36" r="20" stroke="var(--primary)" stroke-width="3" />
+          <path d="M32 16 C32 10, 48 10, 48 16 C48 22, 38 28, 32 32" stroke="var(--secondary)" stroke-width="2.5"
+            stroke-dasharray="3 3" />
+          <rect x="24" y="24" width="16" height="24" rx="4" fill="var(--bg-primary)" stroke="var(--text-muted)" />
+          <circle cx="32" cy="30" r="4" fill="var(--accent)" />
+        </svg>
+        <h3 data-translate="tip2-title">Daily Flossing</h3>
+        <p data-translate="tip2-desc">Floss once a day to clean the hidden 35% of tooth surfaces that standard
+          toothbrush bristles cannot reach.</p>
+      </div>
+
+      <!-- Tip 3 -->
+      <div class="card">
+        <!-- Nutrition Custom SVG Icon -->
+        <svg class="card-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M32 20 C22 20, 16 26, 16 38 C16 50, 24 54, 32 54 C40 54, 48 50, 48 38 C48 26, 42 20, 32 20 Z"
+            fill="var(--bg-primary)" stroke="var(--primary)" stroke-width="3" />
+          <path d="M32 20 C32 14, 38 10, 42 12" stroke="var(--secondary)" stroke-width="3" />
+          <path d="M35 12 C32 12, 30 15, 30 18" stroke="var(--accent)" stroke-width="2" />
+        </svg>
+        <h3 data-translate="tip3-title">Sugar Management</h3>
+        <p data-translate="tip3-desc">Limit sugar frequency. Teeth acid attacks last for 20 minutes after every meal or
+          sugary beverage.</p>
+      </div>
+
+      <!-- Tip 4 -->
+      <div class="card">
+        <!-- Stethoscope/Clinic Custom SVG Icon -->
+        <svg class="card-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 16 H52 V52 H12 Z" stroke="var(--primary)" stroke-width="3" rx="4" />
+          <path d="M22 16 V10 H42 V16" stroke="var(--secondary)" stroke-width="2.5" />
+          <path d="M22 34 H42 M32 24 V44" stroke="var(--accent)" stroke-width="4" />
+        </svg>
+        <h3 data-translate="tip4-title">Regular Checkups</h3>
+        <p data-translate="tip4-desc">Visit your dentist every six months for clinical cleaning, early screening, and
+          professional prevention advice.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Daily Habits Logger (Tracker) -->
+  <section class="section container" id="tracker">
+    <div class="section-title">
+      <h2 data-translate="tracker-title">Bilingual Habits Logger</h2>
+      <p data-translate="tracker-subtitle">Click bubbles to record your routines. Morning brush (🌅), Night brush (🌃),
+        Floss (🧵). Tracker persists in your browser.</p>
+    </div>
+
+    <div class="tracker-card">
+      <div class="tracker-wrapper">
+        <!-- Tracker Interactive Columns -->
+        <div class="tracker-grid" id="tracker-grid-box">
+          <!-- Injected dynamically by JavaScript -->
+        </div>
+
+        <!-- Tracker Analytics -->
+        <div class="tracker-status-box">
+          <div class="circular-progress" id="circular-progress-wheel">
+            <span class="progress-value" id="tracker-percentage">0%</span>
+          </div>
+          <h4 style="margin-bottom: 0.5rem;" data-translate="tracker-strength">Shield Strength</h4>
+          <p style="font-size: 0.85rem; margin-bottom: 1.5rem;" data-translate="tracker-stat-desc">Weekly goals: 14
+            brushes, 7 flosses.</p>
+          <button class="btn btn-secondary" onclick="resetHabitsTracker()" style="width: 100%;"
+            data-translate="tracker-reset">Reset Week</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pediatric Fluoride Dosage Calculator -->
+  <section class="section container" id="fluoride">
+    <div class="section-title">
+      <h2 data-translate="fluoride-title">Pediatric Fluoride Guide</h2>
+      <p data-translate="fluoride-subtitle">Select your child's age group to display recommended toothpaste guidelines
+        and dose illustrations.</p>
+    </div>
+
+    <div class="fluoride-card">
+      <!-- Calculator Age Category Selector -->
+      <div class="age-tabs">
+        <button class="age-tab active" data-age="under3" data-translate="age-under3">Under 3 Years</button>
+        <button class="age-tab" data-age="3to6" data-translate="age-3to6">3 - 6 Years</button>
+        <button class="age-tab" data-age="over6" data-translate="age-over6">Over 6 Years</button>
+      </div>
+
+      <div class="fluoride-content-grid">
+        <!-- SVG Interactive Visualizer -->
+        <div class="dose-visual-box" id="fluoride-visual-dose">
+          <!-- Custom toothbrush dose representation loaded here -->
+        </div>
+
+        <!-- Output Parameters Box -->
+        <div class="dose-info-box">
+          <div class="info-item">
+            <h4 data-translate="dose-label">Recommended Dose</h4>
+            <p id="fluoride-dose-info">A thin rice-sized smear of toothpaste.</p>
+          </div>
+          <div class="info-item">
+            <h4 data-translate="ppm-label">Fluoride Concentration</h4>
+            <p id="fluoride-ppm-info">1000 ppm (parts per million) fluoride.</p>
+          </div>
+          <div class="info-item">
+            <h4 data-translate="freq-label">Recommended Frequency</h4>
+            <p id="fluoride-freq-info">Twice daily (spit out, do not rinse with water).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Quiz Section -->
+  <section class="section container" id="quiz">
+    <div class="section-title">
+      <h2 data-translate="quiz-sec-title">Interactive Oral Health Assessment</h2>
+      <p data-translate="quiz-sec-subtitle">Answer 5 clinical questions to gauge your daily oral hygiene habit score and
+        evaluate risk levels.</p>
+    </div>
+
+    <div class="quiz-section">
+      <!-- Confetti Canvas Layer -->
+      <canvas id="confetti-canvas"></canvas>
+
+      <!-- Progress Tracker -->
+      <div class="quiz-progress-bar">
+        <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+      </div>
+
+      <!-- Question Panel -->
+      <div id="quiz-card-box">
+        <div class="quiz-header">
+          <span style="font-weight: 600; color: var(--primary);">
+            <span data-translate="quiz-question">Question</span> <span id="quiz-q-num">1</span> <span
+              data-translate="quiz-of">of</span> <span id="quiz-q-total">5</span>
+          </span>
+        </div>
+        <h3 class="quiz-question-title" id="quiz-q-title">Question Text?</h3>
+
+        <div class="quiz-options" id="quiz-options-box">
+          <!-- Dynamic options go here -->
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center;">
+          <button class="btn btn-secondary" id="quiz-prev-btn" onclick="prevQuizQuestion()" style="width: auto;"
+            data-translate="quiz-prev-btn">Previous</button>
+          <span style="color: var(--text-muted); font-size: 0.9rem;">Auto-advances on select</span>
+        </div>
+      </div>
+
+      <!-- Result Panel -->
+      <div class="quiz-result" id="quiz-result-box">
+        <span style="font-size: 4rem; display: block; margin-bottom: 0.5rem;">📊</span>
+        <h3 class="result-status" data-translate="quiz-result-title">Your Dental Health Report</h3>
+        <div class="result-score" id="result-score-label">8/10</div>
+        <div class="result-status" id="result-status-label">Excellent Defensive Shield 🛡️</div>
+        <p class="result-desc" id="result-desc-label">Your habits are perfect! Continue brushing twice daily and
+          visiting the dentist.</p>
+        <button class="btn btn-primary" onclick="restartQuiz()" style="width: auto;"
+          data-translate="quiz-restart-btn">Restart Quiz</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Educational Accordion Library -->
+  <section class="section container" id="library">
+    <div class="section-title">
+      <h2 data-translate="lib-title">Educational Prevention Library</h2>
+      <p data-translate="lib-subtitle">Deep-dive into common clinical concepts, understand the etiology of dental
+        disease, and prevent them.</p>
+    </div>
+
+    <!-- Search Engine -->
+    <div class="search-bar-container">
+      <input type="text" class="search-input" id="lib-search-input" data-translate-placeholder="search-placeholder"
+        placeholder="Search clinical guides...">
+    </div>
+
+    <div class="library-container">
+      <!-- Item 1 -->
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span data-translate="lib1-header">How Dental Cavities Form (Tooth Decay)</span>
+          <span class="accordion-icon">+</span>
+        </div>
+        <div class="accordion-content">
+          <div class="accordion-inner" data-translate="lib1-body">
+            Cavities occur when acid-producing bacteria in plaque metabolize dietary sugars. This acid attacks the hard
+            enamel surface, leading to demineralization. Preventing cavities requires interrupting this cycle by
+            brushing away plaque, reducing sugar exposure frequency, and strengthening enamel using fluoride.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span data-translate="lib2-header">Etiology of Gum Disease (Gingivitis vs Periodontitis)</span>
+          <span class="accordion-icon">+</span>
+        </div>
+        <div class="accordion-content">
+          <div class="accordion-inner" data-translate="lib2-body">
+            Gum disease starts as gingivitis—inflammation of the gums caused by bacterial plaque buildup along the
+            gumline. If untreated, it can advance to periodontitis, which destroys the bone supporting the teeth.
+            Clinical prevention includes daily flossing, target brushing, and routine scale-and-polish procedures.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span data-translate="lib3-header">The Critical Role of Fluoride & Sealants</span>
+          <span class="accordion-icon">+</span>
+        </div>
+        <div class="accordion-content">
+          <div class="accordion-inner" data-translate="lib3-body">
+            Fluoride is a natural mineral that rebuilds weak enamel and prevents tooth decay. Dental sealants are thin
+            protective coatings applied to the chewing surfaces of permanent back teeth, sealing out decay-causing food
+            and plaque. Ask your dentist about clinical fluoride varnish treatments.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Contact Form -->
+  <section class="section container" id="contact">
+    <div class="section-title">
+      <h2 data-translate="contact-title">Ask A Preventive Educator</h2>
+      <p data-translate="contact-subtitle">Have questions about brushing techniques, products, or child oral hygiene?
+        Drop a message for expert advice.</p>
+    </div>
+
+    <div class="contact-section">
+      <form id="contact-form">
+        <div class="form-group">
+          <label class="form-label" data-translate="label-name">Your Name</label>
+          <input type="text" class="form-input" required data-translate-placeholder="label-name">
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-translate="label-email">Email Address</label>
+          <input type="email" class="form-input" required data-translate-placeholder="label-email">
+        </div>
+        <div class="form-group">
+          <label class="form-label" data-translate="label-message">Your Inquiry</label>
+          <textarea class="form-input" rows="4" required data-translate-placeholder="label-message"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;" data-translate="btn-submit">Send
+          Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Clinical Disclaimer -->
+  <div class="container">
+    <div class="disclaimer-box">
+      <strong data-translate="disclaimer-title">Clinical Disclaimer:</strong>
+      <span data-translate="disclaimer-body">The information provided on this website is strictly for general
+        educational purposes and does not constitute professional dental diagnosis, advice, or treatment. Always consult
+        with a qualified dentist or primary healthcare provider regarding dental symptoms or conditions.</span>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container" style="display: flex; flex-direction: column; gap: 0.8rem; align-items: center;">
+      <a href="https://instagram.com/srhsyn8102" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.5rem; color: var(--primary); font-weight: 600; text-decoration: none;">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span data-translate="footer-instagram">Follow us on Instagram: @srhsyn8102</span>
+      </a>
+      <p data-translate="footer-text">© 2026 Preventive Dentistry Guide. Designed with premium medical standards.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

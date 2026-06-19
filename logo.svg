@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 250" width="100%" height="100%">
+  <defs>
+    <!-- Shield Gradient -->
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9" /> <!-- Light Blue -->
+      <stop offset="100%" stop-color="#0D9488" /> <!-- Teal -->
+    </linearGradient>
+    
+    <!-- Tooth Gradient (Soft depth) -->
+    <linearGradient id="toothGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F0FDFA" /> <!-- Extremely light teal-white -->
+    </linearGradient>
+
+    <!-- Drop Shadow for Premium Feel -->
+    <filter id="dropShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F766E" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Background (Optional, but useful for previewing against white background) -->
+  <rect width="800" height="250" fill="#FFFFFF" rx="16" />
+
+  <!-- LOGO MARK (ICON) -->
+  <g transform="translate(40, -10)">
+    <!-- Shield Container -->
+    <path d="M 130 50 
+             C 180 50, 210 60, 210 110 
+             C 210 165, 170 205, 130 230 
+             C 90 205, 50 165, 50 110 
+             C 50 60, 80 50, 130 50 Z" 
+          fill="url(#shieldGrad)" 
+          filter="url(#dropShadow)" />
+
+    <!-- Stylized Tooth -->
+    <path d="M 105 100 
+             C 112 100, 120 108, 130 108 
+             C 140 108, 148 100, 155 100 
+             C 165 100, 168 115, 165 130 
+             C 162 145, 158 158, 152 158 
+             C 147 158, 142 145, 130 138 
+             C 118 145, 113 158, 108 158 
+             C 102 158, 98 145, 95 130 
+             C 92 115, 95 100, 105 100 Z" 
+          fill="url(#toothGrad)" />
+
+    <!-- Subtle Checkmark -->
+    <!-- White outline for checkmark separation -->
+    <path d="M 105 132 L 123 150 L 155 110" 
+          fill="none" 
+          stroke="#FFFFFF" 
+          stroke-width="12" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" />
+          
+    <!-- Teal checkmark -->
+    <path d="M 105 132 L 123 150 L 155 110" 
+          fill="none" 
+          stroke="#0D9488" 
+          stroke-width="6" 
+          stroke-linecap="round" 
+          stroke-linejoin="round" />
+  </g>
+
+  <!-- LOGO TYPOGRAPHY -->
+  <g transform="translate(280, 0)">
+    <!-- Primary Brand Name -->
+    <text x="0" y="115" 
+          font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+          font-size="38" 
+          font-weight="800" 
+          fill="#0F766E" 
+          letter-spacing="-0.5px">Preventive Dentistry</text>
+          
+    <!-- Secondary/Subtitle Name -->
+    <text x="0" y="160" 
+          font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" 
+          font-size="28" 
+          font-weight="400" 
+          fill="#0EA5E9" 
+          letter-spacing="4px">GUIDE</text>
+  </g>
+</svg>
